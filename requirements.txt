@@ -1,0 +1,6 @@
+duckdb
+matplotlib
+notebook
+numpy
+pandas
+scikit-learn

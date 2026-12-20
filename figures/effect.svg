@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="How far off each delivery time estimate is, on average">
+  <rect width="760" height="274" rx="8" fill="#ffffff"/>
+  <text x="24" y="34" font-size="16" font-weight="600" fill="#18181b">How far off each delivery time is, on average</text>
+  <text x="24" y="54" font-size="13" fill="#52525b">Orders from November 1 to 15, 2026. Shorter is better.</text>
+  <text x="24" y="89" font-size="14" fill="#18181b">Average on every order</text>
+  <rect x="276" y="74" width="380.0" height="20" rx="3" fill="#a1a1aa"/>
+  <text x="666" y="89" font-size="14" font-weight="600" fill="#18181b">7.0 min</text>
+  <text x="24" y="127" font-size="14" fill="#18181b">Distance only</text>
+  <rect x="276" y="112" width="277.8" height="20" rx="3" fill="#a1a1aa"/>
+  <text x="563.8" y="127" font-size="14" font-weight="600" fill="#18181b">5.1 min</text>
+  <text x="24" y="165" font-size="14" fill="#18181b">Columns known at checkout</text>
+  <rect x="276" y="150" width="195.7" height="20" rx="3" fill="#2563eb"/>
+  <text x="481.7" y="165" font-size="14" font-weight="600" fill="#18181b">3.6 min</text>
+  <text x="24" y="203" font-size="14" fill="#18181b">All nine columns, in the notebook</text>
+  <rect x="276" y="188" width="105.1" height="20" rx="3" fill="none" stroke="#a1a1aa" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="391.1" y="203" font-size="14" font-weight="600" fill="#18181b">1.9 min</text>
+  <text x="24" y="241" font-size="14" fill="#18181b">All nine columns, at checkout</text>
+  <rect x="276" y="226" width="373.7" height="20" rx="3" fill="#a1a1aa"/>
+  <text x="659.7" y="241" font-size="14" font-weight="600" fill="#18181b">6.9 min</text>
+</svg>
